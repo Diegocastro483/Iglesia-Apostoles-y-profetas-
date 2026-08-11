@@ -1,5 +1,4 @@
 # Iglesia-Apostoles-y-profetas-
-sirve para ver el programas en vivo
 <!DOCTYPE html>
 <html lang="es">
 <head>
